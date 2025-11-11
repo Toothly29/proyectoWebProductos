@@ -1,0 +1,795 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --colorFooter: rgb(61, 166, 235);
+    --textoBoton: rgb(255, 255, 255);
+    --fondoBoton: rgb(106, 183, 255);
+    --colorh1: rgb(10, 43, 151);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    width: 100%;
+    height: 100%;
+    background-image: url(imgProductos/fondoweb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.fondoOpaco {
+    padding: 1rem 1rem 1rem 1rem;
+    background-color: #daf3ff;
+    max-width: 65%;
+    margin: auto auto;
+    border-radius: 10px;
+}
+
+.fondoOpacoForm {
+    padding: 1rem 1rem 1rem 1rem;
+    background-color: #daf3ff;
+    max-width: 15%;
+    margin: auto auto;
+    border-radius: 10px;
+}
+
+section {
+    text-align: center;
+}
+
+p {
+    margin: 10px;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    color: var(--colorh1);
+    margin-bottom: 3rem;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+}
+
+/* ========== HEADER ========== */
+
+header {
+    display: flex;
+    gap: 30%;
+    justify-content: center;
+    background-color: var(--colorFooter);
+    padding: 5px;
+    align-items: center;
+}
+
+.imgLogo {
+    max-width: 25%;
+}
+
+.apartadosHeader {
+    display: flex;
+    gap: 30%;
+}
+
+.botonHeader {
+    border: none;
+    background-color: var(--fondoBoton);
+    padding: 9%;
+    border-radius: 6px;
+    color: var(--textoBoton);
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+}
+
+.botonHeader:hover {
+    transition: 0.3s;
+    background-color: rgb(239, 249, 255);
+    color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========== FOOTER ========== */
+
+html{
+    height: 100%;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main,
+.InfoPrincipal,
+.Novedades,
+.Promociones {
+    flex-shrink: 0;
+}
+
+footer {
+    margin-top: auto;
+    background-color: var(--colorFooter);
+    text-align: center;
+    padding: 2rem;
+}
+
+.parrafoFooter {
+    margin: 0;
+    color: var(--textoBoton);
+}
+
+.iconoWsp {
+    width: 4rem;
+    position: fixed;
+    right: 2%;
+    bottom: 4%;
+}
+
+.iconoWsp:hover {
+    cursor: pointer;
+    transition: 0.3s;
+    transform: scale(1.12);
+}
+
+/* ========== BODY HOME ========== */
+
+.productosBody {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgBody {
+    max-width: 40%;
+    margin-top: 2rem;
+}
+
+.imgBody:hover {
+    cursor: pointer;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.Novedades,
+.Promociones {
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+body .recuadroHome {
+    background-color: rgba(255, 255, 255, 0.932);
+    border-radius: 16px;
+    padding: 25px;
+    width: 70%;
+    box-shadow: 0 4px 15px rgba(27, 91, 134, 0.2);
+    margin: 10px auto;
+}
+
+.reseña {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 16px;
+    width: 280px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+}
+
+.header-reseña {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.usuario {
+    font-weight: bold;
+    color: #333;
+}
+
+.estrellas {
+    color: #f5a623;
+    font-size: 1rem;
+}
+
+.texto-reseña {
+    margin: 0;
+    color: #555;
+}
+
+.contenedor-reseñas {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* ========== BODY CATEGORIAS ========== */
+
+.botonCategoria {
+    width: 100%;
+    padding: 10% 50px 10% 50px;
+    border: none;
+    color: var(--textoBoton);
+    background-color: var(--fondoBoton);
+    border-radius: 6px;
+}
+
+.botonCategoria:hover {
+    cursor: pointer;
+    background-color: rgb(75, 189, 255);
+    transition: 0.3s;
+    transform: scale(1.1);
+}
+
+.categorias {
+    display: inline-block;
+    align-items: center;
+}
+
+.opiniones {
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+.recuadroHome {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== BODY LISTADO ========== */
+
+.producto {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.producto:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.productosList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.imgListado {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.imgUltListado {
+    width: 40%;
+}
+
+.imgUltListado:hover {
+    cursor: pointer;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.precio-original {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 6px;
+}
+
+.precio-descuento {
+    color: #e63946;
+    font-weight: bold;
+}
+
+/* ========== BODY SERVICIOS ========== */
+
+.seccionesServicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.pServicios {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.listaServicios {
+    padding-left: 20px;
+}
+
+.recuadroServicio {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(27, 91, 134, 0.2);
+}
+
+/* ========== BODY PRODUCTO INDIVIDUAL ========== */
+.producto-detalle {
+    padding: 2rem;
+}
+
+.producto-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.columna-derecha {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.columna-derecha h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.columna-izquierda img {
+  max-width: 350px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+#nombreProducto {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#precioProducto {
+  font-size: 1.5rem;
+}
+
+#descripcionProducto {
+    font-size: 1rem;
+}
+
+#cantidad {
+  width: 70px;
+  padding: 5px;
+  font-size: 1rem;
+}
+
+.botonProducto {
+  background-color: var(--fondoBoton);
+  padding: 10px;
+  font-size: 1rem;
+  width: 20%;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.botonProducto:hover{
+    background-color: rgb(187, 229, 255);
+    color: black;
+    transition: 0.5s;
+}
+
+/* ========== FORMULARIO ========== */
+
+.botonForm {
+    border: none;
+    color: white;
+    padding: 8px 22px 8px 22px;
+    background-color: rgb(0, 110, 255);
+}
+
+.botonForm:hover {
+    background-color: rgb(140, 186, 255);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    scale: 115%;
+}
+
+.labels {
+    display: block;
+}
+
+.etiquetas {
+    margin-bottom: 1rem;
+    margin-top: 10px;
+}
+
+.enviar {
+    margin-top: 0.5rem;
+}
+
+.fondoForm {
+    background-color: rgb(158, 205, 236);
+    border-radius: 10px;
+    width: 15%;
+    height: 10%;
+    padding: 0.5%;
+    text-align: right;
+}
+
+form {
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.formularioContacto {
+    text-align: center;
+}
+
+.h1Form {
+    margin: 2%;
+}
+
+/* ========== REVEAL ========== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+    margin: 5% 0%;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========== MEDIA QUERIES ========== */
+
+/* ===== PC ===== */
+@media (max-width: 2560px) {
+    header {
+        display: flex;
+        align-items: center;
+        padding: 0rem;
+    }
+
+    .imgLogo {
+        max-width: 27%;
+    }
+
+    .apartadosHeader {
+        gap: 2rem;
+    }
+
+    .botonHeader {
+        padding: 10px 20px;
+        width: 80%;
+    }
+
+    .imgBody {
+        max-width: 55% !important;
+    }
+
+    .opinionesParrafo {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .recuadroHome {
+        width: 85%;
+        padding: 15px;
+        margin: 20px;
+    }
+
+    .Novedades,
+    .Promociones {
+        margin: 1rem auto;
+    }
+
+    .iconoWsp {
+        width: 4rem;
+        position: fixed;
+        right: 4% !important;
+        bottom: 4% !important;
+    }
+
+    .productosList {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        margin: 1rem auto;
+        max-width: 80%;
+    }
+
+    .producto {
+        text-align: center;
+    }
+
+    .imgListado {
+        max-width: 80%;
+        height: auto;
+    }
+
+    .imgUltListado {
+        width: 90%;
+    }
+}
+
+/* ===== PORTÁTIL ===== */
+@media (max-width: 1440px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        gap: 35%;
+        padding: 0.5rem;
+    }
+
+    .imgLogo {
+        max-width: 27%;
+    }
+
+    .apartadosHeader {
+        gap: 2rem;
+    }
+
+    .botonHeader {
+        padding: 10px 20px;
+        width: 80%;
+    }
+
+    .imgBody {
+        max-width: 55% !important;
+    }
+
+    .opinionesParrafo {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .recuadroHome {
+        width: 85%;
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .Novedades,
+    .Promociones {
+        margin: 1rem auto;
+    }
+
+    .iconoWsp {
+        width: 4rem;
+        position: fixed;
+        right: 4% !important;
+        bottom: 4% !important;
+    }
+
+    .productosList {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin: 1rem auto;
+        max-width: 80%;
+    }
+
+    .producto {
+        width: 220px;
+        height: 320px;
+
+    }
+
+    .imgListado {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .imgUltListado {
+        width: 90%;
+    }
+
+    .fondoOpacoForm {
+        padding: 1rem 1rem 1rem 1rem;
+        background-color: #daf3ff;
+        max-width: 25%;
+        margin: auto auto;
+        border-radius: 10px;
+    }
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        align-items: center;
+        gap: 0;
+        padding: 1rem;
+    }
+
+    .imgLogo {
+        max-width: 25%;
+        margin-left: 3%;
+    }
+
+    .apartadosHeader {
+        gap: 1rem;
+        margin-right: 3%;
+    }
+
+    .botonHeader {
+        padding: 10px 20px;
+        width: 80%;
+    }
+
+    .imgBody {
+        max-width: 60% !important;
+    }
+
+    .opinionesParrafo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .recuadroHome {
+        width: 85%;
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .Novedades,
+    .Promociones {
+        margin: 1rem auto;
+    }
+
+    .iconoWsp {
+        width: 4rem;
+        position: fixed;
+        right: 4% !important;
+        bottom: 4% !important;
+    }
+
+    .productosList {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin: 1rem auto;
+        max-width: 90%;
+    }
+
+    .producto {
+        width: 45%;
+    }
+
+    .imgListado {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .imgUltListado {
+        width: 90%;
+    }
+
+    .fondoOpacoForm {
+        max-width: 35%;
+    }
+}
+
+/* ===== MÓVIL ===== */
+@media (max-width: 425px) {
+
+    section {
+        margin: 0 10px 0px 20px;
+    }
+
+    .botonHeader {
+        font-size: 1rem;
+    }
+
+    .imgLogo {
+        max-width: 45%;
+        margin-left: 10%;
+    }
+
+    .apartadosHeader {
+        flex-direction: column;
+        gap: 1rem;
+        margin-right: 10%;
+    }
+
+    .botonHeader {
+        padding: 10px 20px;
+        width: 80%;
+    }
+
+    .productosBody {
+        flex-direction: column;
+    }
+
+    .imgBody {
+        max-width: 50%;
+    }
+
+    .opinionesParrafo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .recuadroHome {
+        width: 85%;
+        padding: 15px;
+        margin: 20px;
+    }
+
+    .Novedades,
+    .Promociones {
+        margin: 1rem auto;
+    }
+
+    .iconoWsp {
+        width: 4rem;
+        position: fixed;
+        right: 4% !important;
+        bottom: 4% !important;
+    }
+
+    .productosList {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        margin: 3rem auto;
+        max-width: 90%;
+    }
+
+    .producto {
+        width: 50px;
+        height: 70px;
+    }
+
+    .imgListado {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .imgUltListado {
+        width: 90%;
+    }
+
+    .fondoOpacoForm {
+        width: 90%;
+    }
+
+    .botonProducto{
+        width: 45%;
+    }
+
+}

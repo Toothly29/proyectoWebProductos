@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="logo">
+                <a href="home.html"><img class="imgLogo" src="imgProductos/logoweb.png"></a>
+            </div>
+
+            <div class="apartadosHeader">
+                <a href="home.html" class="botonHeader">Inicio</a>
+                <a href="productos.html" class="botonHeader">Productos</a>
+                <a href="contacto.html" class="botonHeader">Contacto</a>
+            </div>
+
+        </header>
+
+        <div class="fondoOpacoForm">
+            <section class="formularioContacto">
+                <h2 class="h1Form">Formulario de contacto</h2>
+                <form id="formulario" action="formu.php" method="post">
+                    <div class="etiquetas">
+                        <label for="nombre">Nombre:</label>
+                        <input id="nombre" name="nombre" type="text" placeholder="Nombre">
+                    </div>
+                    <div class="etiquetas">
+                        <label for="email">E-mail: </label>
+                        <input id="email" name="email" type="email" placeholder="usuario@usuario.com">
+                    </div>
+                    <div class="etiquetas">
+                        <label for="comentario">Comentario: </label>
+                        <p>
+                            <textarea id="comentario" cols="30" rows="5"
+                               name="comentario" placeholder="Introduce aquí tu comentario"></textarea>
+                        </p>
+                    </div>
+                    <div class="enviar">
+                        <button class="botonForm" type="submit">Enviar</button>
+                    </div>
+                </form>
+
+                <p id="mensaje"></p>
+            </section>
+        </div>
+
+        <footer>
+            <p class="parrafoFooter">&copy; 2025 BlueWave</p>
+        </footer>
+
+        <a href="http://wa.me/34123123123"><img class="iconoWsp" src="imgProductos/iconwsp.webp"></a>
+    </div>
+</body>
+
+</html>
